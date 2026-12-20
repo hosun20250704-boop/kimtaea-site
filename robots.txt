@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hosun20250704-boop.github.io/kimtaea-site/sitemap.xml
+Sitemap: https://xn--4k0bm05bngi.com/sitemap.xml
