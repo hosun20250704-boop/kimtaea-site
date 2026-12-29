@@ -232,6 +232,37 @@ footer{color:#c3cddb}
 .lead2,.works{grid-template-columns:minmax(0,1fr)}.hs .scenes figure{aspect-ratio:16/9}.bar .nav{gap:0 14px}}
 @media(prefers-reduced-motion:reduce){.works a{transition:none}}
 
+/* 영상제작 의뢰하기 */
+.bar .nav .rq{color:var(--deep);font-weight:800}
+#request{display:none}
+@media screen{body.req #request{display:block}body.req>:not(.bar,#request,footer){display:none}}
+.rqh{background:linear-gradient(90deg,rgb(8 25 54/.94),rgb(8 25 54/.66) 60%,rgb(8 25 54/.25)),url(nova-book.jpg) center/cover no-repeat;color:#fff}
+.rqh h1{font-size:clamp(34px,5vw,54px);line-height:1.2;margin:0 0 14px;color:#fff}
+.rqh p{max-width:34em;font-size:17px;color:#d9e1ea}
+.rqh a{display:inline-flex;align-items:center;min-height:44px;margin-top:10px;color:#f1cf96;font-weight:700;text-underline-offset:5px}
+.rqg{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:start}
+.rqf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 18px;background:#fff;border:1px solid var(--line);border-radius:28px;padding:clamp(20px,3.5vw,40px);box-shadow:0 18px 55px rgb(33 53 80/.1)}
+.rqf>*{grid-column:1/-1}.rqf>.h{grid-column:auto}
+.rqf label.f,.rqf legend{display:block;font-weight:700;font-size:15.5px;color:var(--deep);margin-bottom:8px;padding:0}
+.rqf i{font-style:normal;font-weight:600;font-size:13px;color:var(--rose);margin-left:6px}
+.rqf fieldset{border:0;margin:0;padding:0}
+.rqf :is(input:not([type=radio],[type=checkbox]),select,textarea),#rq-text{width:100%;min-height:50px;padding:11px 14px;border:1px solid #b9ae9b;border-radius:12px;background:#fffdf8;color:var(--ink);font:400 16px/1.6 var(--sans)}
+.rqf textarea{min-height:150px;resize:vertical}
+.rqf :is(input,select,textarea):focus-visible,#rq-text:focus-visible,#request button:focus-visible{outline:2px solid var(--plum);outline-offset:2px}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.opts label{display:flex;align-items:center;gap:10px;min-height:50px;padding:10px 14px;border:1px solid var(--line);border-radius:12px;font-size:15.5px;font-weight:600;cursor:pointer}
+.opts label:has(:checked){border-color:var(--plum);background:var(--plane)}
+.opts input{flex:none;width:18px;height:18px;margin:0;accent-color:var(--plum)}
+#request button.btn{border:0;font-family:var(--sans);cursor:pointer;justify-content:center}
+#rq-out{border-top:2px solid var(--gold);padding-top:24px}
+#rq-out h2{font-size:24px}#rq-out p{font-size:15px;color:var(--sub);margin:8px 0 14px}
+#rq-text{min-height:260px;margin-bottom:14px}
+.rqs h2{font-size:26px;margin-bottom:14px}
+.rqs dl{margin:0 0 32px}.rqs dt{font-weight:800;padding-top:14px;border-top:1px solid var(--line)}.rqs dd{margin:4px 0 14px;font-size:15.5px;color:var(--sub)}
+.rqs .m{font-size:19px;font-weight:800;overflow-wrap:anywhere}
+@media(max-width:820px){.rqg{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.rqf>.h{grid-column:1/-1}.opts{grid-template-columns:minmax(0,1fr)}}
+
 @media print{
   .hero{background:#fffcf7!important}.works img,.lead2 img,.vision{display:none}.lead2{grid-template-columns:1fr}
   .bar,.scenes,dialog{display:none}
@@ -270,7 +301,7 @@ footer{color:#c3cddb}
 </head>
 <body>
 
-<div class="bar"><div class="wrap"><a class="me" href="#top">김태아</a><nav class="nav" aria-label="페이지 안내"><a href="#forum">대상 수상</a><a href="#teach">강의</a><a href="#works">대표 영상</a><a href="#career">경력</a><a href="#cert">자격·수상</a><a href="#contact">연락처</a></nav></div></div>
+<div class="bar"><div class="wrap"><a class="me" href="#top">김태아</a><nav class="nav" aria-label="페이지 안내"><a href="#forum">대상 수상</a><a href="#teach">강의</a><a href="#works">대표 영상</a><a href="#career">경력</a><a href="#cert">자격·수상</a><a href="#contact">연락처</a><a class="rq" href="#request">영상제작 의뢰</a></nav></div></div>
 
 <header class="band hero" id="top">
   <div class="wrap">
@@ -280,7 +311,7 @@ footer{color:#c3cddb}
         <h1>김태아<small>상상을 장면으로, 배움을 결과물로 만드는 AI 영상 교육</small></h1>
       </div>
       <p class="lead">AI 교육 수강생에서 시작해 유튜브 크리에이터가 되고, 지금은 그 배움을 전하는 강사입니다. 스토리 기획부터 이미지·영상·음악 생성과 편집까지 직접 해 온 경험으로, 초보자의 눈높이에서 끝까지 완주하도록 돕습니다.</p>
-      <div class="btns"><a class="btn" href="https://www.youtube.com/@hosun호순이의귀농일기" target="_blank" rel="noopener">유튜브 채널 보기</a><a class="btn ln" href="#contact">연락처 보기</a></div>
+      <div class="btns"><a class="btn" href="https://www.youtube.com/@hosun호순이의귀농일기" target="_blank" rel="noopener">유튜브 채널 보기</a><a class="btn" href="#request">영상제작 의뢰하기</a><a class="btn ln" href="#contact">연락처 보기</a></div>
       <div class="now">
         <div><span>대상</span>2026 경북WE리더 AI포럼 대상 수상</div>
         <div><span>현</span>경북 AI디지털배움터 강사</div>
@@ -465,7 +496,7 @@ footer{color:#c3cddb}
 </section>
 
 <section class="band vision">
-  <div class="wrap"><h2>상상은 언제나<br>더 멀리, 더 아름답게</h2><p>당신의 생각이 영상으로 태어나는 순간까지, 기획부터 완성까지 함께합니다.</p><a class="btn" href="#contact">강의 문의하기</a></div>
+  <div class="wrap"><h2>상상은 언제나<br>더 멀리, 더 아름답게</h2><p>당신의 생각이 영상으로 태어나는 순간까지, 기획부터 완성까지 함께합니다.</p><div class="btns"><a class="btn" href="#request">영상제작 의뢰하기</a><a class="btn" href="#contact">강의 문의하기</a></div></div>
 </section>
 
 <section class="band contact" id="contact">
@@ -473,12 +504,58 @@ footer{color:#c3cddb}
     <h2 style="margin-bottom:22px">연락처</h2>
     <dl>
       <div><dt>강의 문의</dt><dd><a href="mailto:hafnium72@naver.com">hafnium72@naver.com</a></dd></div>
-      <div><dt>영상 제작 문의 (NOVA Contents Lab)</dt><dd><a href="mailto:hosun2025@naver.com">hosun2025@naver.com</a></dd></div>
+      <div><dt>영상 제작 문의 (NOVA Contents Lab)</dt><dd><a href="mailto:hafnium72@naver.com">hafnium72@naver.com</a></dd><dd style="font-size:15px"><a href="#request">의뢰서 작성하기</a></dd></div>
       <div><dt>유튜브</dt><dd><a href="https://www.youtube.com/@hosun호순이의귀농일기" target="_blank" rel="noopener">@hosun호순이의귀농일기</a></dd></div>
       <div><dt>스튜디오</dt><dd><a href="https://novacontentlab.netlify.app/" target="_blank" rel="noopener">NOVA Contents Lab</a></dd></div>
     </dl>
   </div>
 </section>
+
+<main id="request">
+  <section class="band rqh"><div class="wrap">
+    <h1>영상제작 의뢰하기</h1>
+    <p>어떤 영상이 필요한지 적어 주세요. 정해지지 않은 항목은 비워 두셔도 됩니다.</p>
+    <a href="#works">직접 만든 대표 영상 먼저 보기</a>
+  </div></section>
+  <section class="band"><div class="wrap rqg">
+    <form class="rqf" id="rq-form">
+      <div class="h"><label class="f" for="rq-name">이름 또는 기관명<i>필수</i></label><input id="rq-name" required autocomplete="name"></div>
+      <div class="h"><label class="f" for="rq-reply">답변 받을 연락처<i>필수</i></label><input id="rq-reply" required placeholder="이메일 또는 전화번호"></div>
+      <fieldset><legend>영상 종류<i>필수</i></legend><div class="opts">
+        <label><input type="radio" name="kind" id="rq-k1" value="AI 브랜드 영상" required>AI 브랜드 영상</label>
+        <label><input type="radio" name="kind" id="rq-k2" value="제품 홍보 콘텐츠">제품 홍보 콘텐츠</label>
+        <label><input type="radio" name="kind" id="rq-k3" value="지역·문화 콘텐츠">지역·문화 콘텐츠</label>
+        <label><input type="radio" name="kind" id="rq-k4" value="기타">기타 / 상담 후 결정</label>
+      </div></fieldset>
+      <div class="h"><label class="f" for="rq-len">영상 길이</label><select id="rq-len"><option value="">아직 모르겠어요</option><option>30초 이내</option><option>30초~1분</option><option>1~3분</option><option>3분 이상</option></select></div>
+      <div class="h"><label class="f" for="rq-ratio">화면 방향</label><select id="rq-ratio"><option value="">아직 모르겠어요</option><option>세로 (쇼츠·릴스)</option><option>가로 (유튜브·행사 상영)</option><option>세로와 가로 모두</option></select></div>
+      <div class="h"><label class="f" for="rq-date">희망 완성일</label><input type="date" id="rq-date"></div>
+      <div class="h"><label class="f" for="rq-budget">예산</label><input id="rq-budget" placeholder="예: 협의, 또는 희망 금액"></div>
+      <div><label class="f" for="rq-use">영상을 사용할 곳</label><input id="rq-use" placeholder="예: 유튜브, 매장 화면, 행사장"></div>
+      <div><label class="f" for="rq-body">만들고 싶은 영상<i>필수</i></label><textarea id="rq-body" required placeholder="소개할 대상, 꼭 담고 싶은 내용, 원하는 분위기를 적어 주세요"></textarea></div>
+      <div><label class="f" for="rq-ref">참고 영상 링크</label><input id="rq-ref" placeholder="비슷한 느낌의 영상 주소"></div>
+      <button class="btn" type="submit">의뢰서 만들기</button>
+      <div id="rq-out" hidden>
+        <h2 tabindex="-1" id="rq-done">의뢰서가 준비되었습니다</h2>
+        <p>아직 전송되지 않았습니다. 메일 앱으로 보내거나, 내용을 복사해 hafnium72@naver.com으로 보내 주세요.</p>
+        <textarea id="rq-text" readonly aria-label="작성된 의뢰서"></textarea>
+        <div class="btns"><a class="btn" id="rq-mail" href="mailto:hafnium72@naver.com">메일 앱으로 보내기</a><button class="btn ln" type="button" id="rq-copy" style="border:1.5px solid var(--plum)">의뢰서 복사</button></div>
+        <p role="status" id="rq-msg"></p>
+      </div>
+    </form>
+    <aside class="rqs">
+      <h2>만들 수 있는 영상</h2>
+      <dl>
+        <dt>AI 브랜드 영상</dt><dd>브랜드의 가치와 분위기를 이야기로 전합니다.</dd>
+        <dt>제품 홍보 콘텐츠</dt><dd>제품의 매력을 광고 이미지와 영상으로 보여 줍니다.</dd>
+        <dt>지역·문화 콘텐츠</dt><dd>지역의 풍경과 사람, 이야기를 영상에 담습니다.</dd>
+      </dl>
+      <h2>메일로 바로 문의</h2>
+      <p class="m"><a href="mailto:hafnium72@naver.com">hafnium72@naver.com</a></p>
+      <p style="color:var(--sub);font-size:15px">NOVA Contents Lab 영상 제작 문의</p>
+    </aside>
+  </div></section>
+</main>
 
 <footer class="band" style="padding-block:24px">
   <div class="wrap"><span><b>김태아</b> · AI 영상 콘텐츠 제작 전문 강사</span><span>hafnium72@naver.com</span></div>
@@ -494,6 +571,29 @@ footer{color:#c3cddb}
   }));
   d.querySelector('.shut').addEventListener('click',()=>d.close());
   d.addEventListener('click',e=>{if(e.target===d)d.close()});
+}
+{
+  const q=i=>document.getElementById('rq-'+i),to='hafnium72@naver.com';
+  const route=()=>{
+    const was=document.body.classList.contains('req'),on=location.hash==='#request';
+    document.body.classList.toggle('req',on);
+    if(on)scrollTo({top:0,behavior:'instant'});
+    else if(was){const t=document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView({behavior:'instant'});else scrollTo({top:0,behavior:'instant'})}
+  };
+  addEventListener('hashchange',route);route();
+  q('form').addEventListener('input',e=>{if(e.target!==q('text'))q('out').hidden=true});
+  q('form').addEventListener('submit',e=>{
+    e.preventDefault();
+    const val=i=>q(i).value.trim()||'미정',kind=document.querySelector('[name=kind]:checked').value;
+    const text=['[영상제작 의뢰서]','','이름/기관: '+val('name'),'답변 받을 연락처: '+val('reply'),'영상 종류: '+kind,'영상 길이: '+val('len'),'화면 방향: '+val('ratio'),'희망 완성일: '+val('date'),'예산: '+val('budget'),'사용할 곳: '+val('use'),'참고 영상: '+(q('ref').value.trim()||'없음'),'','만들고 싶은 영상:',val('body')].join('\n');
+    q('text').value=text;q('msg').textContent='';
+    q('mail').href='mailto:'+to+'?subject='+encodeURIComponent('영상제작 의뢰 - '+val('name'))+'&body='+encodeURIComponent(text.replace(/\n/g,'\r\n'));
+    q('out').hidden=false;q('done').focus();
+  });
+  q('copy').addEventListener('click',async()=>{
+    try{await navigator.clipboard.writeText(q('text').value);q('msg').textContent='복사했습니다. 메일에 붙여 넣어 '+to+'으로 보내 주세요.'}
+    catch{q('text').focus();q('text').select();q('msg').textContent='자동 복사가 되지 않았습니다. 선택된 글을 직접 복사해 주세요.'}
+  });
 }
 </script>
 </body>
